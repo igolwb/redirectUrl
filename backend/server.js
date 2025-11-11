@@ -1,13 +1,13 @@
-const express = require('express');
+import express from 'express';
 const app = express();
 
 app.get('/redirect/success', (req, res) => {
-    const deepLink = `myapp://reserva/success`;
+    const deepLink = `hotel://reserva/success`;
     res.redirect(deepLink);
 });
 
 app.get('/redirect/failure', (req, res) => {
-    const deepLink = `myapp://reserva/failure`;
+    const deepLink = `hotel://reserva/failure`;
     res.redirect(deepLink);
 });
 
